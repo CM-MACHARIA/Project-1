@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e"><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container"> 
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 — Page Not Found</title>
+<meta name="description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <link rel="canonical" href="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jamamjadalone.github.io/50-html-css-js-projects/01-simple-404-page/">
+  <meta property="og:title" content="404 — Page Not Found">
+  <meta property="og:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta property="og:site_name" content="50+ HTML CSS JS Projects">
+  <meta property="og:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="404 — Page Not Found">
+  <meta name="twitter:description" content="Modern animated 404 page with CSS effects and JavaScript interaction.">
+  <meta name="twitter:image" content="https://jamamjadalone.github.io/50-html-css-js-projects/og-image.svg"></head>
+<body>
+<div class="container">
+<div class="error">
+<span class="digit">4</span>
+<span class="digit">0</span>
+<span class="digit">4</span>
+</div>
+<p class="message">Oops! Page not found.</p>
+<a href="./" class="btn">Go Back Home</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
